@@ -157,7 +157,7 @@ SMBClient Checking Shares:
 
 ## Initial Foothold
 
-Using SMBClient ang going through the correct share:
+Using SMBClient and going through the correct share:
 
 ```bash
 	└─$ smbclient -N //10.129.1.12/WorkShares 

@@ -16,10 +16,10 @@ A concise technical walkthrough covering service discovery and FTP misconfigurat
 
 ## Methodology Checklist
 
-- [x] Intial Enumeration
+- [x] Initial Enumeration
       - [x] Quick full port scan
 - [x] Gaining a foothold
-- [x] Transfer File (Flag)
+- [x] Exfiltration / Flag Retrieval
 
 ## Reconnaissance & Enumeration
 
